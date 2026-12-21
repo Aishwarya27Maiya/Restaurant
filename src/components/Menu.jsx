@@ -5,7 +5,7 @@ const Menu = ({ category, setCategory }) => {
   return (
     <div className="menu" id="menu">
       <h1>Explore Our Vast Menu Options</h1>
-      <p className="menu-text">What your mood today????</p>
+      <p className="menu-text">What are you in the mood for today? Pick a category to see its dishes.</p>
       <div className="menu-list">
         {menu_list.map((item, index) => (
           <div

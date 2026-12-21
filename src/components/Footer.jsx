@@ -8,8 +8,7 @@ const Footer = () => {
         <div className="footer-content">
             <div className="footer-content-left">
                 <img src={assets.logo} alt="" />
-                <p>fvcdyhsgcfs hsvdcf,ksfc gcdycf sgdiyesf dfieyhgf deufghre degyuf gferugh gfuf gfiyrfkhvn fgderyfgherog dcdvf dbdhf deyfg deyhf dbvewhy fbrdj fvcdyhsgcfs hsvdcf,ksfc gcdycf sgdiyesf dfieyhgf deufghre degyuf gferugh gfuf gfiyrfkhvn fgderyfgherog dcdvf .
-                </p>
+                <p>Tomato brings your favourite local dishes to your door. Browse the menu, build your order and check out in a few clicks.</p>
                 <div className="footer-content-icons">
                     <img src={assets.facebook_icon} alt="fb"/>
                     <img src={assets.twitter_icon} alt="twitter"/>
@@ -21,15 +20,15 @@ const Footer = () => {
                     <li>Home</li>
                     <li>About Us</li>
                     <li>Sign In</li>
-                    <li>Privary Policy</li>
+                    <li>Privacy Policy</li>
                 </ul>
             </div>
             <div className="footer-content-right">
                 <h2>Get in touch</h2>
                 <ul>
                     <li>Phone: (555) 010-0123</li>
-                    <li>Email:tomato@gmail.com</li>
-                    <li>Address:100 Main Street, San Jose, CA</li>
+                    <li>Email: hello@tomato.example</li>
+                    <li>Address: 100 Main Street, San Jose, CA</li>
                 </ul>
             </div>
         </div>

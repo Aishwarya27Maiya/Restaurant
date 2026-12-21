@@ -7,7 +7,7 @@ const Cart = () => {
   const { cartItems, food_list, addToCart, removeFromCart } = useContext(StoreContext);
   const navigate = useNavigate();
 
-  const cartProducts = food_list.filter((item) => cartItems[item._id] == item._id);
+  const cartProducts = food_list.filter((item) => cartItems[item._id] > 0);
   const subtotal = cartProducts.reduce((total, item) => total + item.price * cartItems[item._id], 0);
   const deliveryFee = subtotal > 0 ? 2 : 0;
   const total = subtotal + deliveryFee;

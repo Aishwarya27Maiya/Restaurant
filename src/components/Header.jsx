@@ -9,7 +9,7 @@ const Header = () => {
     <div className="header">
       <div className="header-content">
         <h2>Order your favorite food here</h2>
-        <p>gfds fckdj vfdbvf jfhvbn fklgb ivfb kvjnhgk fbnkfl dxf cvhye cvgc jddkghtk jfjksx jkevg hbkjf cnf gkr lthsgd nmsr klrfih aekfql ivfb kvjnhgk fbnkfl dxf cvhye cvgc jddkghtk jfjksx jkevg hbkjf cnf gkr lthsgd nmsr klrfih aekfql.</p>
+        <p>Choose from a menu of fresh salads, rolls, pasta, desserts and more, made with quality ingredients. Add your favourites to the cart and get them delivered hot to your door.</p>
         <button type="button" onClick={handleViewMenu}>
           View Menu
         </button>

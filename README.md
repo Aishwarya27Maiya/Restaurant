@@ -1,16 +1,40 @@
-# React + Vite
+# Tomato – Food Delivery App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive food-ordering website for a restaurant called Tomato. Browse the menu by category, add dishes to the cart and place an order.
 
-Currently, two official plugins are available:
+**Live demo:** https://aishwarya27maiya.github.io/Restaurant/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+![Tomato home page](docs/screenshot.png)
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Menu by category:** pick a category (salads, rolls, desserts and more) to filter the dishes; pick it again to show everything.
+- **Cart:** add or remove dishes from the menu or the cart, with live quantities, a subtotal, a delivery fee and the total.
+- **Checkout form:** delivery details with required fields, next to the order summary.
+- **Sign-in popup** and an app download section.
+- **Responsive layout** for phones, tablets and desktops.
+- Cart state is shared across pages with **React Context**.
 
-## Expanding the ESLint configuration
+## Built with
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+React, React Router, React Context, JavaScript, HTML, CSS, Vite. Deployed to GitHub Pages.
+
+## Run it locally
+
+```bash
+npm install
+npm run dev      # start the dev server
+npm run build    # production build
+npm run deploy   # publish the build to GitHub Pages
+```
+
+## Project structure
+
+```
+src/
+  App.jsx               routes: home, cart, place order
+  context/StoreContext  cart state shared across pages
+  components/           Nav, Header, Menu, FoodDisplay, FoodItems, AppDownload, Footer, LoginPopup
+  pages/                home, cart, placeOrder
+  assets/assets.js      menu categories, dishes and images
+```
